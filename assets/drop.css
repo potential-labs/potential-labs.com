@@ -1,0 +1,157 @@
+/* Base = the still version: hero, then products, both in normal flow. `.live` turns them into one pinned stage. */
+html { scroll-behavior: auto; }
+#gl { display: none; }
+.hero .pl-wrap { display: flex; flex-direction: column; justify-content: space-between; min-height: calc(100svh - 72px); padding-top: 4svh; padding-bottom: 64px; }
+#word { display: none; }
+.mark { margin: auto 0; font-weight: 600; font-size: min(22.4vw, 300px); line-height: 1.1; letter-spacing: -.045em; white-space: nowrap; }
+.foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
+.foot h1 { margin: 0; font-weight: 700; font-size: clamp(1.375rem, 2.2vw, 2rem); line-height: 1.45; letter-spacing: -.015em; }
+.foot .pl-actions { margin: 0; flex: none; }
+.products .pl-wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: center; min-height: 100svh; }
+.products a { display: grid; justify-items: center; gap: 32px; text-align: center; border-radius: 24px; padding: 16px 0; }
+.slot { display: grid; place-items: center; width: min(21vw, 36svh, 280px); aspect-ratio: 1; border-radius: 50%; background: #fff; }
+.slot img { width: 52%; height: auto; }
+.slot .m-r { width: 78%; mix-blend-mode: multiply; }
+.products a:nth-child(2) .slot { background: var(--ink); }
+.label strong { display: block; font-weight: 700; font-size: 1.5rem; line-height: 2rem; }
+.label small { display: block; margin-top: 4px; color: var(--ink-2); font-size: 1rem; }
+
+.live .stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.live #gl { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+.live .pl-header { position: relative; z-index: 3; mix-blend-mode: multiply; }
+/* A white copy of the header, clipped to whatever dark shape is behind it (see cover() in drop.js). */
+.live .pl-header.over { position: absolute; inset: 0 0 auto; z-index: 4; mix-blend-mode: screen; pointer-events: none; color: #fff; }
+.over .pl-lang, .over .pl-nav a { color: #fff; }
+.over .pl-logo img { filter: grayscale(1) invert(1) brightness(1.6); mix-blend-mode: normal; }
+.pl-header:has(.pl-logo:focus-visible) + .over .pl-logo, .pl-header:has(.pl-nav a:nth-child(1):focus-visible) + .over .pl-nav a:nth-child(1), .pl-header:has(.pl-nav a:nth-child(2):focus-visible) + .over .pl-nav a:nth-child(2), .pl-header:has(.pl-nav a:nth-child(3):focus-visible) + .over .pl-nav a:nth-child(3) { outline: 2px solid #fff; outline-offset: 3px; }
+.live .hero, .live .products { position: absolute; inset: 0; z-index: 2; }
+.live .hero { padding-top: 72px; }
+.live #word { display: block; position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; }
+.live .mark { visibility: hidden; }
+.live .stage.grab { cursor: grab; }
+.live .stage.grabbing, .live .stage.grabbing * { cursor: grabbing; user-select: none; }
+.live .products .slot, .live .products a:nth-child(2) .slot { background: none; }
+.live .products { pointer-events: none; }
+.live .products.on { pointer-events: auto; }
+.live .slot img { opacity: 0; }
+.live .label small { color: #3d4450; } /* sits on the drops' coloured shadows */
+.live .label { opacity: 0; will-change: transform, opacity; }
+
+/* Vision and mission: still version first, then the pair inside the liquid. Phrases stay whole when they fit. */
+.foot h1 span, .say span { display: inline-block; }
+.say { display: grid; place-items: center; min-height: 50svh; padding: 0 40px; text-align: center; }
+.pl .say h2 { font-size: var(--t-lead); letter-spacing: 0; }
+.say p { max-width: 20em; margin-top: 16px; font-weight: 700; font-size: clamp(1.625rem, 3.6vw, 3.25rem); line-height: 1.42; letter-spacing: -.02em; text-wrap: balance; }
+.say .more { max-width: none; margin-top: 24px; font-weight: 500; font-size: clamp(1.125rem, 1.5vw, 1.375rem); line-height: 1.6; letter-spacing: 0; }
+.live .inside { position: absolute; inset: 0; z-index: 2; color: #fff; pointer-events: none; }
+.live .say { position: absolute; inset: 0; opacity: 0; }
+
+/* Flywheel. The still version is the site's own tick ring (main.css). */
+.wheel { padding: 112px 0; }
+.wheel .pl-head { text-align: center; }
+.wheel .pl-wheel { margin: 40px auto 0; }
+.core, .anchor { display: none; }
+.live .anchor { display: block; position: absolute; left: 0; }
+.live .stage-track { position: relative; }
+/* Live: a wheel round the drop. JS hangs the five steps on its rim and turns it; the step at the front is the big one. */
+.live .wheel { --b: clamp(44px, min(8vw, 14.5svh), 136px); --r: min(27.5svh, 18vw, 320px); --x: 31%; --y: 58.5%; position: absolute; inset: 0; z-index: 2; padding: 0; opacity: 0; pointer-events: none; }
+.live .wheel .pl-wrap { height: 100%; padding-top: max(72px, 12svh); }
+.live .wheel .pl-head { text-align: left; }
+.live .wheel .pl-wheel { display: contents; }
+.live .wheel .pl-ring { display: none; }
+.live .core { display: block; position: absolute; left: var(--x); top: var(--y); width: calc(var(--r) * 1.32); height: calc(var(--r) * 1.32); margin: calc(var(--r) * -.66); }
+.live .rim { position: absolute; left: 50%; top: 50%; translate: -50% -50%; overflow: visible; fill: none; stroke: #c3cad3; stroke-width: 2; stroke-linecap: round; }
+.live .rim .on { stroke: var(--accent); stroke-width: 4; }
+.live .rim circle { fill: #7d8794; stroke: none; }
+.live .wheel .pl-wheel > p { position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; display: block; width: max-content; height: auto; color: #fff; font-size: clamp(.8125rem, 1.5vw, 1.375rem); line-height: 1.4; white-space: nowrap; }
+.live .wheel .pl-wheel ul { position: absolute; left: var(--x); top: var(--y); width: 0; height: 0; margin: 0; padding: 0; background: none; }
+.live .wheel .pl-wheel li { position: absolute; inset: 0 auto auto 0; width: max-content; padding: 0; text-align: left; transform-origin: 0 0; }
+.live .wheel .pl-wheel li::before, .live .wheel .pl-wheel li::after { content: none; }
+.live .wheel .pl-wheel b { width: max-content; color: #5f6875; font-size: var(--b); line-height: 1.2; letter-spacing: -.03em; white-space: nowrap; transition: color 200ms var(--ease); }
+.live .wheel .pl-wheel .now b { color: var(--ink); }
+.live .wheel .pl-wheel li span { margin-top: calc(var(--b) * .04); color: var(--ink-2); font-size: max(1rem, calc(var(--b) * .23)); line-height: 1.4; white-space: nowrap; }
+/* the open mobile menu must not be blended or clipped with the header */
+.live .pl-header:has(.site-menu) { z-index: 5; mix-blend-mode: normal; clip-path: none !important; }
+
+@media (max-width: 860px) {
+  .hero .pl-wrap { min-height: calc(100svh - 60px); padding-bottom: 32px; }
+  .mark { font-size: min(34vw, 25svh); line-height: .95; white-space: normal; }
+  .foot { flex-direction: column; align-items: stretch; gap: 24px; }
+  .foot br { display: none; }
+  .live .hero { padding-top: 60px; }
+  .products .pl-wrap { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 12px; padding-top: 60px; }
+  .products a { grid-template-columns: auto minmax(0, 1fr); align-items: center; justify-items: start; text-align: left; gap: 24px; padding: 8px 0; }
+  .slot { width: min(38vw, 22svh); }
+  .label strong { font-size: 1.25rem; }
+  .label small { text-wrap: balance; }
+  .say { padding: 0 20px; }
+  .say p { font-size: clamp(1.25rem, 6.6vw, 2.5rem); text-wrap: wrap; } .say span:has(span) { display: inline; }
+  .say .more { font-size: 1.125rem; }
+}
+@media (max-width: 860px) and (orientation: portrait) {
+  .live .wheel { --b: clamp(40px, min(13vw, 7.4svh), 84px); --r: min(36vw, 19svh); --x: 50%; --y: 47%; }
+  .live .wheel .pl-wrap { padding-top: 76px; }
+  .live .wheel .pl-head { text-align: center; } .live .wheel .pl-head p { margin-top: 4px; }
+  .live .wheel .pl-wheel li { text-align: center; }
+  .live .wheel .pl-wheel > p { width: 5.4em; text-align: center; white-space: normal; }
+}
+@media (max-height: 480px) { .live .wheel { --x: 38%; } .live .wheel .pl-head h2 { font-size: 1.375rem; } .live .wheel .pl-head p { margin-top: 2px; font-size: .875rem; } .live .wheel .pl-wrap { padding-top: 64px; } .live .wheel .pl-wheel > p { width: 5.4em; text-align: center; white-space: normal; } }
+/* Same ticks as main.css, as a tiled image: the repeating gradient made the GPU stall for ~80ms the first time it was drawn. */
+.pl-year ol > li::after { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='16'%3E%3Cpath fill='%2314171c' fill-opacity='.2' d='M0 0h12v1H0z'/%3E%3C/svg%3E") 0 0 / 12px 16px repeat-y; }
+
+/* History: the ticks become a graduated tube. The liquid sits under the ticks, the drop runs above them. */
+.live .pl-year { position: relative; }
+.live .tube { position: absolute; overflow: hidden; background: rgba(20, 23, 28, .045); }
+.live .fill { position: absolute; inset: 0; background: var(--fill) 0 0 / 100% 2px; transform: translateY(-100%); will-change: transform; }
+.live .bead { position: absolute; width: 52px; height: 52px; pointer-events: none; transform: translate(-50%, -50%) scale(0); background: var(--bead) center / 100% 100% no-repeat; will-change: transform; }
+.live .pl-year ol > li::before { transition: background-color 200ms var(--ease); }
+.live .pl-year ol > li.past::before { background: var(--accent); }
+.live .pl-year ol > li:not(.past)::before { background: var(--ink-2); }
+.live .pl-year time { transition: color 200ms var(--ease); }
+.live .pl-year li:not(.here) time { color: var(--ink-2); }
+.live .pl-year .here time { color: var(--accent); }
+/* Videos: closed until the drop arrives, then blue liquid clears to the player. */
+.live .pl-video { position: relative; }
+.live .pl-video::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; background: var(--pool) center / cover; }
+.live .closed { opacity: 0; }
+@media (max-width: 560px) { .live .bead { width: 40px; height: 40px; } }
+
+/* Our Principles: the flask stays beside the text. The canvas is larger than the flask, to leave room for its shadow. */
+.poured #careers { background: var(--bg); }
+.poured .gem { --g: clamp(220px, min(34vw, 100svh - 300px), 460px); display: block; width: var(--g); height: var(--g); margin: calc(var(--g) * -.06) 0 calc(var(--g) * -.1) calc(var(--g) * -.16); pointer-events: none; }
+/* Why We Exist: one screen, text only once the liquid is behind it. */
+.poured .pl-why { position: relative; display: grid; align-items: center; min-height: 100svh; overflow: hidden; background: var(--bg); color: #fff; }
+.poured .sea { position: absolute; inset: 0; width: 100%; height: 100%; }
+.poured .pl-why .pl-wrap { position: relative; z-index: 1; display: block; text-align: center; opacity: var(--in, 0); }
+.poured .pl-why:not(.under) .pl-wrap { pointer-events: none; }
+.poured .pl-why h2 { margin-bottom: 28px; color: #fff; font-size: clamp(2.5rem, 6.4vw, 6rem); line-height: 1.1; letter-spacing: -.03em; }
+.poured .pl-why h2 ~ p { max-width: none; color: #fff; text-wrap: balance; }
+.poured #careers .pl-head > :not(canvas) { position: relative; z-index: 1; }
+.poured .pl-why .pl-wrap > div:last-child { justify-self: stretch; margin-top: clamp(40px, 9svh, 96px); }
+.poured .pl-why .pl-actions { justify-content: center; }
+.poured .pl-why .pl-btn-main { background: #fff; color: var(--accent-press); }
+.poured .pl-why .pl-btn-sub { background: transparent; color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .75); }
+.poured .pl-why .pl-btn-main:hover { background: #e6f0ff; }
+.poured .pl-why .pl-btn-sub:hover { background: rgba(255, 255, 255, .14); }
+.poured .pl-why a:focus-visible { outline-color: #fff; }
+@media (max-width: 860px) { .poured .gem { --g: min(88vw, 380px); margin: 0 auto -24px; } }
+/* The drop leaves the flywheel and falls into the history, over the end of the stage and behind the headings. */
+.live #history { position: relative; z-index: 3; }
+.live #history h2, .live #history h3 { z-index: 1; }
+.live #history h2 { position: relative; }
+/* Video stills */
+.pl-play { position: relative; display: block; height: 100%; }
+.pl-play img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pl-play svg { position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px; transition: transform 200ms var(--ease); }
+.pl-play circle { fill: rgba(255, 255, 255, .94); }
+.pl-play path { fill: var(--accent); }
+.pl-play:hover svg { transform: scale(1.06); }
+.pl .pl-play:focus-visible { outline: 3px solid #fff; outline-offset: -6px; }
+
+/* English: words are longer, so the flywheel's steps break onto two lines and the hub's label wraps. */
+html[lang="en"] .foot h1 { max-width: 25em; text-wrap: balance; }
+html[lang="en"].live .wheel { --b: clamp(36px, min(6.4vw, 12svh), 108px); }
+html[lang="en"].live .wheel .pl-wheel b { width: min-content; line-height: 1.08; white-space: normal; overflow-wrap: normal; }
+html[lang="en"].live .wheel .pl-wheel > p { width: 7em; text-align: center; white-space: normal; }
+@media (max-width: 860px) and (orientation: portrait) { html[lang="en"].live .wheel { --b: clamp(32px, min(11vw, 5.6svh), 72px); } }
+@media (max-width: 360px) { html[lang="en"] .foot .pl-btn { padding-inline: 8px; white-space: nowrap; } }
