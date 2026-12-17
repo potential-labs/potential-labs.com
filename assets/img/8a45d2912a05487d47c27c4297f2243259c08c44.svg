@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="37.08" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 41.2 37.08" width="41.2">
+<g id="Button">
+<g clip-path="url(#clip0_0_6926)" id="Icon">
+<path d="M20.6 25.4067C24.3924 25.4067 27.4667 22.3324 27.4667 18.54C27.4667 14.7476 24.3924 11.6733 20.6 11.6733C16.8076 11.6733 13.7333 14.7476 13.7333 18.54C13.7333 22.3324 16.8076 25.4067 20.6 25.4067Z" id="Vector" stroke="var(--stroke-0, #0A0A0A)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.37333"/>
+<path d="M20.6 11.6733C18.8368 13.5247 17.8533 15.9834 17.8533 18.54C17.8533 21.0966 18.8368 23.5553 20.6 25.4067C22.3632 23.5553 23.3467 21.0966 23.3467 18.54C23.3467 15.9834 22.3632 13.5247 20.6 11.6733Z" id="Vector_2" stroke="var(--stroke-0, #0A0A0A)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.37333"/>
+<path d="M13.7333 18.54H27.4667" id="Vector_3" stroke="var(--stroke-0, #0A0A0A)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.37333"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_6926">
+<rect fill="white" height="16.48" transform="translate(12.36 10.3)" width="16.48"/>
+</clipPath>
+</defs>
+</svg>

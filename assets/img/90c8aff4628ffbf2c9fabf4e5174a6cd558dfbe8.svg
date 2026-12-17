@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="48" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 48 48" width="48">
+<g id="Container">
+<path d="M0 24C0 10.7452 10.7452 0 24 0V0C37.2548 0 48 10.7452 48 24V24C48 37.2548 37.2548 48 24 48V48C10.7452 48 0 37.2548 0 24V24Z" fill="var(--fill-0, #0066CC)"/>
+<g id="Icon">
+<path d="M33.801 22C34.2577 24.2413 33.9322 26.5714 32.8789 28.6018C31.8255 30.6322 30.1079 32.2401 28.0125 33.1573C25.9171 34.0746 23.5706 34.2458 21.3643 33.6424C19.158 33.039 17.2252 31.6974 15.8883 29.8414C14.5514 27.9854 13.8911 25.7272 14.0177 23.4434C14.1442 21.1595 15.0499 18.9881 16.5837 17.2912C18.1174 15.5943 20.1866 14.4744 22.4461 14.1185C24.7056 13.7625 27.0188 14.1919 29 15.335" id="Vector" stroke="var(--stroke-0, white)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M21 23L24 26L34 16" id="Vector_2" stroke="var(--stroke-0, white)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</g>
+</g>
+</svg>

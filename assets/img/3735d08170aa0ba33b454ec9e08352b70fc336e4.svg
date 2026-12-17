@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="20" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 20 20" width="20">
+<g id="Icon">
+<path d="M2.08334 14.1667C1.50119 11.4194 1.50119 8.58061 2.08334 5.83333C2.15983 5.55434 2.30762 5.30006 2.51218 5.09551C2.71674 4.89095 2.97101 4.74316 3.25001 4.66667C7.71955 3.92622 12.2805 3.92622 16.75 4.66667C17.029 4.74316 17.2833 4.89095 17.4878 5.09551C17.6924 5.30006 17.8402 5.55434 17.9167 5.83333C18.4988 8.58061 18.4988 11.4194 17.9167 14.1667C17.8402 14.4457 17.6924 14.6999 17.4878 14.9045C17.2833 15.1091 17.029 15.2568 16.75 15.3333C12.2805 16.0739 7.71953 16.0739 3.25001 15.3333C2.97101 15.2568 2.71674 15.1091 2.51218 14.9045C2.30762 14.6999 2.15983 14.4457 2.08334 14.1667Z" id="Vector" stroke="var(--stroke-0, #99A1AF)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.66667"/>
+<path d="M8.33333 12.5L12.5 10L8.33333 7.5V12.5Z" id="Vector_2" stroke="var(--stroke-0, #99A1AF)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.66667"/>
+</g>
+</svg>

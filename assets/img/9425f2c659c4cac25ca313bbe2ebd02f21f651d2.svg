@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="41.3471" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 37.5884 41.3471" width="37.5884">
+<g id="Container">
+<g id="ChevronBadge">
+<path d="M0 22.5529C0 12.1732 8.41441 3.75881 18.7941 3.75881V3.75881C29.1738 3.75881 37.5882 12.1732 37.5882 22.5529V22.5529C37.5882 32.9326 29.1738 41.347 18.7941 41.347V41.347C8.41441 41.347 0 32.9326 0 22.5529V22.5529Z" fill="var(--fill-0, #EBF4FF)"/>
+<g id="ChevronIcon">
+<g id="Icon">
+<g id="ChevronIcon_2">
+<path d="M15.74 28.6611L21.8481 22.553L15.74 16.4449" id="Vector" stroke="var(--stroke-0, #0066CC)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.54504"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

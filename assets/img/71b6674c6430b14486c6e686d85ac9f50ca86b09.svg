@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="16.48" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 16.48 16.48" width="16.48">
+<g id="Icon">
+<path d="M8.24 15.1067C12.0324 15.1067 15.1067 12.0324 15.1067 8.24C15.1067 4.44764 12.0324 1.37333 8.24 1.37333C4.44764 1.37333 1.37333 4.44764 1.37333 8.24C1.37333 12.0324 4.44764 15.1067 8.24 15.1067Z" id="Vector" stroke="var(--stroke-0, #0A0A0A)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.37333"/>
+<path d="M8.24 1.37333C6.4768 3.22469 5.49333 5.68336 5.49333 8.24C5.49333 10.7966 6.4768 13.2553 8.24 15.1067C10.0032 13.2553 10.9867 10.7966 10.9867 8.24C10.9867 5.68336 10.0032 3.22469 8.24 1.37333Z" id="Vector_2" stroke="var(--stroke-0, #0A0A0A)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.37333"/>
+<path d="M1.37333 8.24H15.1067" id="Vector_3" stroke="var(--stroke-0, #0A0A0A)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.37333"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="42.346" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 38.4964 42.346" width="38.4964">
+<g id="Container:margin">
+<g id="Container">
+<path d="M0.000158975 23.0979C0.000158975 12.4674 8.61784 3.84975 19.2483 3.84975V3.84975C29.8787 3.84975 38.4964 12.4674 38.4964 23.0979V23.0979C38.4964 33.7283 29.8787 42.346 19.2483 42.346V42.346C8.61784 42.346 0.000158975 33.7283 0.000158975 23.0979V23.0979Z" fill="var(--fill-0, #EBF4FF)"/>
+<g id="ChevronIcon">
+<path d="M16.1204 29.3539L22.376 23.0983L16.1204 16.8426" id="Vector" stroke="var(--stroke-0, #0066CC)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.60652"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="180" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 369 180" width="369">
+<g id="Frame 2147236774">
+<g id="app-icon">
+<g filter="url(#filter0_d_0_6376)" id="Rectangle 138">
+<rect fill="var(--fill-0, white)" height="100" rx="22" width="100" x="40" y="16"/>
+</g>
+<g id="grid">
+<line id="Line 17" stroke="var(--stroke-0, #FAF8F9)" x1="90.5" x2="90.5" y1="16" y2="116"/>
+<line id="Line 18" stroke="var(--stroke-0, #FAF8F9)" x1="133.998" x2="46.9982" y1="22.709" y2="109.709"/>
+<line id="Line 19" stroke="var(--stroke-0, #FAF8F9)" x1="133.291" x2="46.2911" y1="109.709" y2="22.709"/>
+<circle cx="90" cy="66" id="Ellipse 86" r="24.5" stroke="var(--stroke-0, #FAF8F9)"/>
+<circle cx="90" cy="66" fill="var(--fill-0, white)" id="Ellipse 85" r="13.5" stroke="var(--stroke-0, #FAF8F9)"/>
+</g>
+<g id="logo">
+<path d="M101.759 33.8354C103.939 33.8354 105.707 35.603 105.707 37.7834V52.1517C105.707 54.332 103.939 56.0997 101.759 56.0997H87.212V63.2847C87.212 64.1511 86.9265 64.9939 86.4003 65.6823L69.1084 88.3086C68.586 88.9922 69.0735 89.9789 69.9339 89.979H115.939C118.119 89.9792 119.887 91.7467 119.887 93.927C119.887 96.1072 118.119 97.8748 115.939 97.875H69.9339C62.534 97.8749 58.3418 89.3945 62.835 83.5149L79.316 61.9486V33.8356C79.316 33.8356 81.0836 33.8354 83.264 33.8354H101.759ZM87.212 47.3726C87.212 47.8316 87.5841 48.2037 88.0432 48.2037H96.9797C97.4388 48.2037 97.8109 47.8316 97.8109 47.3726V42.5626C97.8109 42.1035 97.4388 41.7314 96.9797 41.7314H88.0432C87.5841 41.7314 87.212 42.1035 87.212 42.5626V47.3726Z" fill="black"/>
+<path d="M88.3826 78.5474C88.3826 77.1703 89.499 76.0539 90.8761 76.0539H113.286C114.663 76.0539 115.779 77.1703 115.779 78.5474V81.5011C115.779 82.8782 114.663 83.9946 113.286 83.9946H90.8761C89.499 83.9946 88.3826 82.8782 88.3826 81.5011V78.5474Z" fill="var(--fill-0, #3B82F6)"/>
+<path d="M106.963 68.5151C106.963 71.2115 104.777 73.3973 102.08 73.3973C99.3841 73.3973 97.1982 71.2115 97.1982 68.5151C97.1982 65.8187 99.3841 63.6329 102.08 63.6329C104.777 63.6329 106.963 65.8187 106.963 68.5151Z" fill="var(--fill-0, #3B82F6)"/>
+</g>
+</g>
+<g id="app-icon_2">
+<g filter="url(#filter1_d_0_6376)" id="Rectangle 138_2">
+<rect fill="var(--fill-0, white)" height="75" rx="16.5" width="75" x="172" y="28.5"/>
+</g>
+<g id="grid_2">
+<line id="Line 17_2" stroke="var(--stroke-0, #FAF8F9)" stroke-width="0.75" x1="209.875" x2="209.875" y1="28.5" y2="103.5"/>
+<line id="Line 18_2" stroke="var(--stroke-0, #FAF8F9)" stroke-width="0.75" x1="242.499" x2="177.249" y1="33.5318" y2="98.7818"/>
+<line id="Line 19_2" stroke="var(--stroke-0, #FAF8F9)" stroke-width="0.75" x1="241.968" x2="176.718" y1="98.7818" y2="33.5318"/>
+<circle cx="209.5" cy="66" id="Ellipse 86_2" r="18.375" stroke="var(--stroke-0, #FAF8F9)" stroke-width="0.75"/>
+<circle cx="209.5" cy="66" fill="var(--fill-0, white)" id="Ellipse 85_2" r="10.125" stroke="var(--stroke-0, #FAF8F9)" stroke-width="0.75"/>
+</g>
+<g id="logo_2">
+<path d="M218.151 41.4297C219.817 41.4297 221.167 42.78 221.167 44.4458V55.4225C221.167 57.0882 219.817 58.4386 218.151 58.4386H207.038V63.9276C207.038 64.5895 206.82 65.2334 206.418 65.7593L193.208 83.0448C192.808 83.567 193.181 84.3208 193.838 84.3209H228.984C230.65 84.321 232 85.6713 232 87.337C232 89.0026 230.649 90.3529 228.984 90.3531H193.838C188.185 90.353 184.982 83.8743 188.415 79.3826L201.006 62.9069V41.4298C201.006 41.4298 202.356 41.4297 204.022 41.4297H218.151ZM207.038 51.7715C207.038 52.1221 207.322 52.4064 207.673 52.4064H214.5C214.851 52.4064 215.135 52.1221 215.135 51.7715V48.0968C215.135 47.7462 214.851 47.4619 214.5 47.4619H207.673C207.322 47.4619 207.038 47.7462 207.038 48.0968V51.7715Z" fill="black"/>
+<path d="M207.932 75.5876C207.932 74.5356 208.785 73.6827 209.837 73.6827H226.957C228.009 73.6827 228.862 74.5356 228.862 75.5876V77.8441C228.862 78.8962 228.009 79.749 226.957 79.749H209.837C208.785 79.749 207.932 78.8962 207.932 77.8441V75.5876Z" fill="var(--fill-0, #3B82F6)"/>
+<path d="M222.127 67.9234C222.127 69.9833 220.457 71.6532 218.397 71.6532C216.337 71.6532 214.667 69.9833 214.667 67.9234C214.667 65.8635 216.337 64.1936 218.397 64.1936C220.457 64.1936 222.127 65.8635 222.127 67.9234Z" fill="var(--fill-0, #3B82F6)"/>
+</g>
+</g>
+<g id="app-icon_3">
+<g filter="url(#filter2_d_0_6376)" id="Rectangle 138_3">
+<rect fill="var(--fill-0, white)" height="50" rx="11" width="50" x="279" y="41"/>
+</g>
+<g id="grid_3">
+<line id="Line 17_3" stroke="var(--stroke-0, #FAF8F9)" stroke-width="0.5" x1="304.25" x2="304.25" y1="41" y2="91"/>
+<line id="Line 18_3" stroke="var(--stroke-0, #FAF8F9)" stroke-width="0.5" x1="325.999" x2="282.499" y1="44.3545" y2="87.8545"/>
+<line id="Line 19_3" stroke="var(--stroke-0, #FAF8F9)" stroke-width="0.5" x1="325.645" x2="282.145" y1="87.8545" y2="44.3545"/>
+<circle cx="304" cy="66" id="Ellipse 86_3" r="12.25" stroke="var(--stroke-0, #FAF8F9)" stroke-width="0.5"/>
+<circle cx="304" cy="66" fill="var(--fill-0, white)" id="Ellipse 85_3" r="6.75" stroke="var(--stroke-0, #FAF8F9)" stroke-width="0.5"/>
+</g>
+<g id="logo_3">
+<path d="M309.658 50C310.748 50 311.631 50.8832 311.631 51.9728V59.1525C311.631 60.242 310.748 61.1253 309.658 61.1253H302.39V64.7155C302.39 65.1485 302.247 65.5696 301.984 65.9136L293.343 77.2198C293.082 77.5614 293.326 78.0544 293.756 78.0545H316.744C317.834 78.0545 318.717 78.9377 318.717 80.0272C318.717 81.1167 317.834 81.9999 316.744 82H293.756C290.058 81.9999 287.963 77.7623 290.209 74.8244L298.444 64.0479V50.0001C298.444 50.0001 299.327 50 300.417 50H309.658ZM302.39 56.7644C302.39 56.9938 302.576 57.1797 302.805 57.1797H307.27C307.5 57.1797 307.686 56.9938 307.686 56.7644V54.3609C307.686 54.1315 307.5 53.9456 307.27 53.9456H302.805C302.576 53.9456 302.39 54.1315 302.39 54.3609V56.7644Z" fill="black"/>
+<path d="M302.975 72.3422C302.975 71.654 303.532 71.0962 304.22 71.0962H315.418C316.107 71.0962 316.664 71.654 316.664 72.3422V73.8181C316.664 74.5062 316.107 75.0641 315.418 75.0641H304.22C303.532 75.0641 302.975 74.5062 302.975 73.8181V72.3422Z" fill="var(--fill-0, #3B82F6)"/>
+<path d="M312.259 67.3291C312.259 68.6765 311.167 69.7687 309.819 69.7687C308.472 69.7687 307.38 68.6765 307.38 67.3291C307.38 65.9818 308.472 64.8895 309.819 64.8895C311.167 64.8895 312.259 65.9818 312.259 67.3291Z" fill="var(--fill-0, #3B82F6)"/>
+</g>
+</g>
+</g>
+<defs>
+<filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="180" id="filter0_d_0_6376" width="180" x="0" y="0">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" result="hardAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+<feOffset dy="24"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.101961 0 0 0 0 0.101961 0 0 0 0 0.101961 0 0 0 0.16 0"/>
+<feBlend in2="BackgroundImageFix" mode="normal" result="effect1_dropShadow_0_6376"/>
+<feBlend in="SourceGraphic" in2="effect1_dropShadow_0_6376" mode="normal" result="shape"/>
+</filter>
+<filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="135" id="filter1_d_0_6376" width="135" x="142" y="16.5">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" result="hardAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+<feOffset dy="18"/>
+<feGaussianBlur stdDeviation="15"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.101961 0 0 0 0 0.101961 0 0 0 0 0.101961 0 0 0 0.16 0"/>
+<feBlend in2="BackgroundImageFix" mode="normal" result="effect1_dropShadow_0_6376"/>
+<feBlend in="SourceGraphic" in2="effect1_dropShadow_0_6376" mode="normal" result="shape"/>
+</filter>
+<filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="130" id="filter2_d_0_6376" width="130" x="239" y="25">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" result="hardAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+<feOffset dy="24"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.101961 0 0 0 0 0.101961 0 0 0 0 0.101961 0 0 0 0.16 0"/>
+<feBlend in2="BackgroundImageFix" mode="normal" result="effect1_dropShadow_0_6376"/>
+<feBlend in="SourceGraphic" in2="effect1_dropShadow_0_6376" mode="normal" result="shape"/>
+</filter>
+</defs>
+</svg>

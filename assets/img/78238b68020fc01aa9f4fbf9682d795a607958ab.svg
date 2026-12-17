@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="20.6" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 20.6 20.6" width="20.6">
+<g id="Icon">
+<path d="M13.7333 6.86667C15.0992 6.86667 16.4091 7.40925 17.3749 8.37507C18.3407 9.34088 18.8833 10.6508 18.8833 12.0167V18.025H15.45V12.0167C15.45 11.5614 15.2691 11.1247 14.9472 10.8028C14.6253 10.4809 14.1886 10.3 13.7333 10.3C13.278 10.3 12.8414 10.4809 12.5195 10.8028C12.1975 11.1247 12.0167 11.5614 12.0167 12.0167V18.025H8.58333V12.0167C8.58333 10.6508 9.12592 9.34088 10.0917 8.37507C11.0575 7.40925 12.3675 6.86667 13.7333 6.86667Z" id="Vector" stroke="var(--stroke-0, #99A1AF)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.71667"/>
+<path d="M5.15 7.725H1.71667V18.025H5.15V7.725Z" id="Vector_2" stroke="var(--stroke-0, #99A1AF)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.71667"/>
+<path d="M3.43333 5.15C4.38142 5.15 5.15 4.38142 5.15 3.43333C5.15 2.48524 4.38142 1.71667 3.43333 1.71667C2.48524 1.71667 1.71667 2.48524 1.71667 3.43333C1.71667 4.38142 2.48524 5.15 3.43333 5.15Z" id="Vector_3" stroke="var(--stroke-0, #99A1AF)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.71667"/>
+</g>
+</svg>
